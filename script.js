@@ -3,18 +3,18 @@ for (let i = 0; i < 20; i++) {
   console.log(i + 1);
 }
 console.log("---------- While ----------");
-let j = 0;
-while (j < 20) {
-  console.log(j + 1);
-  j++;
+let a = 0;
+while (a < 20) {
+  console.log(a + 1);
+  a++;
 }
 console.log("---------- ლუწი და კენტი რიცხვები ----------");
 const chosenNumber = +prompt("შეიყვანეთ რიცხვი:");
 for (let number = 1; number <= chosenNumber; number++) {
   if (number % 2 === 0) {
-    console.log(number + " — ლუწი");
+    console.log(number + "  ლუწი");
   } else {
-    console.log(number + " — კენტი");
+    console.log(number + "  კენტი");
   }
 }
 console.log("---------- ჯამის გამოთვლა ----------");
